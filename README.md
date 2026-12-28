@@ -2,11 +2,11 @@
 
 Follow a lone elephant along a rainforest trail at first light. Move in close to watch its eyelids blink and the folds of its ears catch the sun, or pull back to see its feet settle on uneven ground.
 
-[![A walking elephant framed by backlit leaves and mist on a forest trail](media/forest-walk.jpg)](media/ElephantShader-v4-Preview.mp4)
+https://github.com/user-attachments/assets/47d67db9-8a4c-45ff-b823-651629b87fa0
 
 **The app renders this scene in real time using WebGL 2.** JavaScript builds and animates the elephant and forest from mathematical functions. GLSL shaders shape the terrain, shade the skin and foliage, and trace light through the mist. The app imports no 3D models, image textures or recorded motion. The screenshots and video are for this README only.
 
-**[Watch the 10-second walk](media/ElephantShader-v4-Preview.mp4)** · 1280 × 720 · 24 fps · silent MP4
+**[Watch the 10-second walk](media/ElephantShader-v4-Preview.webp)** · 1280 × 720 · 24 fps · silent animated WebP
 
 The clip starts in **Eye** view, cuts to **Profile** at 2.75 seconds, then moves to **Tracking** at 5.25 seconds. Watch for the trunk lift around 7.5 seconds.
 
