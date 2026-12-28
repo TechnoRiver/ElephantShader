@@ -97,3 +97,9 @@ Keep the [media folder](media/) beside this README when copying the documentatio
 Run `node tests/walk.cjs` from the source directory. The test checks indices, material boundaries and closed-surface topology at four geometry levels. It samples 48 seconds of walking on 150% terrain at the lowest level, checking foot drift, pad contact and trunk clearance.
 
 The elephant is a hand-built interpretation of the reference. Anatomy and motion are procedural and have not been validated against a scan or motion capture. Separate surfaces can intersect at extreme angles. Fine vegetation can shimmer at low resolutions, and screen-space effects cannot sample hidden surfaces.
+
+## License
+
+ElephantShader is released under the [MIT License](LICENSE).
+
+`mp4-muxer.js` and `webm-muxer.js` keep the copyright notices in [mp4-muxer-LICENSE.txt](mp4-muxer-LICENSE.txt) and [webm-muxer-LICENSE.txt](webm-muxer-LICENSE.txt).
